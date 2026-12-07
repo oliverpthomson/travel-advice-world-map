@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-06T00:50:43+00:00",
+  "fetchedAt": "2026-12-07T01:05:01+00:00",
   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Australian_citizens",
   "attribution": "Visa requirement data adapted from the Wikipedia article 'Visa requirements for Australian citizens' (CC BY-SA 4.0). May lag official sources - always confirm with the destination's embassy or Smartraveller.",
   "license": "CC BY-SA 4.0",
@@ -1560,7 +1560,7 @@
    "categoryLabel": "Visa on arrival",
    "requirement": "eVisa / Visa on arrival",
    "allowedStay": "90 days",
-   "notes": "Non-Muslim residents are prohibited from visiting Mecca and its holy sites. Other religious places may also be restricted to Non-Muslim people.",
+   "notes": "Non-Muslim residents are prohibited from visiting Mecca and its holy sites. Other religious places may also be restricted to Non-Muslim people. Due to security concerns, the Australian government advises its citizens not to visit Saudi Arabia.",
    "territory": false
   },
   {
@@ -2010,7 +2010,7 @@
    "categoryLabel": "Visa not required",
    "requirement": "Visa not required",
    "allowedStay": "",
-   "notes": "Arrival by sea to Gaza Strip not allowed.",
+   "notes": "Arrival by sea to Gaza Strip not allowed. Due to security concerns, ongoing war, armed conflict, civil unrest and terrorism, the Australian government advises its citizens not to visit Gaza and the West Bank (excluding Jerusalem).",
    "territory": true
   },
   {
