@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-23T23:41:06+00:00",
+  "fetchedAt": "2026-12-24T23:23:50+00:00",
   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Australian_citizens",
   "attribution": "Visa requirement data adapted from the Wikipedia article 'Visa requirements for Australian citizens' (CC BY-SA 4.0). May lag official sources - always confirm with the destination's embassy or Smartraveller.",
   "license": "CC BY-SA 4.0",
@@ -840,7 +840,7 @@
    "categoryLabel": "eVisa (apply online in advance)",
    "requirement": "eVisa",
    "allowedStay": "30 days",
-   "notes": "Passengers who have already made an application, at least two days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website. and present the submission notification at the airport's visa desk may obtain a visa on arrival. Due to security concerns, the Australian government advises its citizens not to visit Iran.",
+   "notes": "Passengers who have already made an application, at least two days before arrival, at the Iranian Ministry of Foreign Affair's e-Visa website. and present the submission notification at the airport's visa desk may obtain a visa on arrival. Entry refused to anyone with a passport containing visas or stamps issued by Israel. Due to security concerns, the Australian government advises its citizens not to visit Iran.",
    "territory": false
   },
   {
@@ -870,7 +870,7 @@
    "categoryLabel": "Electronic travel authority",
    "requirement": "Electronic Travel Authorization",
    "allowedStay": "90 days",
-   "notes": "Entry refused to anyone who \"knowingly issues a public call for boycotting Israel.\"",
+   "notes": "Entry refused to anyone who \"knowingly issues a public call for boycotting Israel\", or who have travelled or been present in the Democratic Republic of Congo, South Sudan or Uganda in the preceding 21 days.",
    "territory": false
   },
   {
@@ -1360,7 +1360,7 @@
    "categoryLabel": "Visa not required",
    "requirement": "Visa not required / eVisa",
    "allowedStay": "14 days / 30 days",
-   "notes": "",
+   "notes": "People may not be allowed to enter from Yemen without prior approval. Crossing the border from either Oman or Yemen may require prior approval.",
    "territory": false
   },
   {
@@ -1880,7 +1880,7 @@
    "categoryLabel": "Visa not required",
    "requirement": "Visa not required",
    "allowedStay": "90 days",
-   "notes": "May apply using 'Smart Service'.",
+   "notes": "May apply using 'Smart Service'. People are not allowed to enter with a passport that contains 'XX' for either their date of birth or gender. Passports must display a person's complete date of birth, including the day, month and year. Additionally, a passport must include both a person's first name and last name; if a passport shows only one name, entry is not allowed.",
    "territory": false
   },
   {
@@ -1970,7 +1970,7 @@
    "categoryLabel": "Visa required in advance",
    "requirement": "Visa required",
    "allowedStay": "",
-   "notes": "Due to safety concerns, Australian government advises its citizens not to visit Yemen. Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
+   "notes": "Due to safety concerns, Australian government advises its citizens not to visit Yemen. Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.). Entry refused to anyone with a passport containing Israeli visas, Israeli border stamps or Egyptian or Jordanian border stamps issued by a border office with Israel.",
    "territory": false
   },
   {
