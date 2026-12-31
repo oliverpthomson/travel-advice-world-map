@@ -1,6 +1,6 @@
 {
  "meta": {
-  "fetchedAt": "2026-12-30T00:18:47+00:00",
+  "fetchedAt": "2026-12-31T00:23:33+00:00",
   "source": "https://en.wikipedia.org/wiki/Visa_requirements_for_Australian_citizens",
   "attribution": "Visa requirement data adapted from the Wikipedia article 'Visa requirements for Australian citizens' (CC BY-SA 4.0). May lag official sources - always confirm with the destination's embassy or Smartraveller.",
   "license": "CC BY-SA 4.0",
@@ -1210,7 +1210,7 @@
    "categoryLabel": "Visa not required",
    "requirement": "Visa not required",
    "allowedStay": "30 days",
-   "notes": "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2026.",
+   "notes": "The Ministry of Foreign Affairs of Mongolia has exempted visas for 34 countries from January 2023 to December 2028.",
    "territory": false
   },
   {
